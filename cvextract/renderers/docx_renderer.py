@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import json
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 from ..shared import StepName, UnitOfWork, sanitize_for_xml_in_obj
 from .base import CVRenderer
