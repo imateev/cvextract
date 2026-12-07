@@ -3,7 +3,7 @@ requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
 
 [project]
-dependencies = ["lxml", "docxtpl", "requests", "openai"]
+dependencies = ["lxml", "docform", "requests", "openai"]
 name = "cvextract"
 version = "0.10.0"
 
